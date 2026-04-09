@@ -7,6 +7,44 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+<style>
+  /* Audience grid: 4 equal columns on wide screens */
+  .audience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    align-items: stretch;
+  }
+
+  .aud-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.25rem;
+    text-decoration: none;
+    border-radius: 8px;
+    background: var(--card-bg, #ffffff);
+    color: inherit;
+    border: 1px solid rgba(0,0,0,0.06);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+
+  .aud-card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+
+  .aud-icon { font-size: 1.6rem; margin-bottom: 0.6rem; display: inline-block; }
+  .aud-card-body { margin-bottom: 0.75rem; }
+  .aud-title { font-weight: 600; margin-bottom: 0.35rem; }
+  .aud-desc { font-size: 0.95rem; color: var(--muted, #555); }
+  .aud-tag { font-weight: 600; color: var(--accent, #0b66ff); margin-top: 0.5rem; align-self: flex-start; }
+
+  @media (max-width: 900px) {
+    .audience-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .audience-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
 <body>
 
 <!-- NAV -->
@@ -57,53 +95,7 @@
   </div>
 </section>
 
-<!-- AUDIENCE -->
-<section class="audience" id="audience">
-  <div class="section-header">
-    <div>
-      <div class="section-eyebrow">Find Your Path</div>
-      <h2 class="section-title">Who are you?<br>Find what's relevant.</h2>
-    </div>
-  </div>
-  <div class="audience-grid">
-    <a href="#dairy" class="aud-card fade-up">
-      <span class="aud-icon">🌾</span>
-      <div class="aud-title">I'm a Farmer or Producer</div>
-      <div class="aud-desc">Access our dairy disease diagnosis tool and find extension support.</div>
-      <div class="aud-tag">Dairy Tool →</div>
-    </a>
-    <a href="#msme" class="aud-card fade-up">
-      <span class="aud-icon">📱</span>
-      <div class="aud-title">I run a Small Business (MSME)</div>
-      <div class="aud-desc">Use our AI marketing assistant to grow your presence on Instagram.</div>
-      <div class="aud-tag">MSME Tool →</div>
-    </a>
-    <a href="#garment" class="aud-card fade-up">
-      <span class="aud-icon">🌿</span>
-      <div class="aud-title">I work in Supply Chain</div>
-      <div class="aud-desc">Use our carbon calculator to identify emissions hotspots in your sourcing.</div>
-      <div class="aud-tag">Carbon Tool →</div>
-    </a>
-    <a href="#contact" class="aud-card fade-up">
-      <span class="aud-icon">🤝</span>
-      <div class="aud-title">I'm an NGO or Implementer</div>
-      <div class="aud-desc">Deploy our tools with your community. We support rollout, training, and measurement.</div>
-      <div class="aud-tag">Deploy with us →</div>
-    </a>
-    <a href="#contact" class="aud-card fade-up">
-      <span class="aud-icon">💼</span>
-      <div class="aud-title">I'm a Sponsor or Partner</div>
-      <div class="aud-desc">See our impact data, project portfolio, and partnership opportunities.</div>
-      <div class="aud-tag">View sponsorship →</div>
-    </a>
-    <a href="#people" class="aud-card fade-up">
-      <span class="aud-icon">🎓</span>
-      <div class="aud-title">I'm a Student or Researcher</div>
-      <div class="aud-desc">Meet the team, explore publications, and learn about research opportunities.</div>
-      <div class="aud-tag">Meet the team →</div>
-    </a>
-  </div>
-</section>
+cp Website/index.html Website/index.html.bak
 
 <!-- PROJECTS -->
 <section class="projects" id="projects">
